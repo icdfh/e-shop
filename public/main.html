@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <div class="main-wrapper">
+
+    <h3 id="role"></h3>
+
+    <div id="admin-panel" style="display: none;">
+        <h3>Создать товар</h3>
+        <input id="title" placeholder="Название"><br>
+        <input id="desc" placeholder="Описание"><br>
+        <input id="price" placeholder="Цена" type="number"><br>
+        <input id="rating" placeholder="Рейтинг"><br>
+        <input id="image"  type="file"><br>
+        <button onclick="createProduct()">Создать</button>
+    </div>
+
+    <h3 style="text-align:center;">Товары</h3>
+    <div id="products"></div>
+
+    <button class="logout-btn" onclick="logout()">Logout</button>
+
+</div>
+
+    <script src="script_main.js"></script>
+</body>
+</html>
